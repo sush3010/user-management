@@ -1,0 +1,235 @@
+== User-management API test: Sun Jun  7 17:33:57 IST 2026 ==
+Log file: user-management-api-test.log
+\n-- Auth: login as sushant --
+{
+  "success": true,
+  "data": {
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNzA2YjdkODAtNWQwNC00ZWJkLThiYmYtYmIwNWFkZDJlYTNjIiwidXNlcm5hbWUiOiJzdXNoYW50Iiwicm9sZXMiOlsiYWRtaW4iXSwiaXNzIjoidXNlci1tYW5hZ2VtZW50LXN2YyIsInN1YiI6IjcwNmI3ZDgwLTVkMDQtNGViZC04YmJmLWJiMDVhZGQyZWEzYyIsImV4cCI6MTc4MDgzNTYzNywiaWF0IjoxNzgwODMzODM3LCJqdGkiOiI1MjdkOWZhNy0wYTJhLTRiMGMtODg2NS04YzUxMGQ5M2YxZDQifQ.weCnaL3WaJn1SW3vA2VyLRi8UvzPWAS9RRXvuRoo1x0",
+    "refresh_token": "3d9e66d5-c3c0-4677-908c-aed1c4db78f802687e36-94f0-40c2-8756-3a7eb631a4b7",
+    "expires_in": 1800
+  }
+}
+\n-- Create user --
+{
+  "success": true,
+  "data": {
+    "id": "e6f801d0-c188-4ecf-a546-3472f01ce50a",
+    "username": "testuser_1780833837",
+    "email": "testuser_1780833837@example.com",
+    "first_name": "Test",
+    "last_name": "User",
+    "is_active": true,
+    "password_set_at": "2026-06-07T12:03:57.982695882Z",
+    "created_at": "2026-06-07T12:03:57.982695882Z",
+    "updated_at": "2026-06-07T12:03:57.982695882Z"
+  }
+}
+\n-- List users --
+{
+  "data": [
+    {
+      "id": "e6f801d0-c188-4ecf-a546-3472f01ce50a",
+      "username": "testuser_1780833837",
+      "email": "testuser_1780833837@example.com",
+      "first_name": "Test",
+      "last_name": "User",
+      "is_active": true,
+      "password_set_at": "2026-06-07T12:03:57.982695Z",
+      "created_at": "2026-06-07T12:03:57.982695Z",
+      "updated_at": "2026-06-07T12:03:57.982695Z"
+    },
+    {
+      "id": "633a02d9-57ee-44e2-82c5-7e11ce4cf1ef",
+      "username": "drishya",
+      "email": "drishu@example.com",
+      "first_name": "Admin",
+      "last_name": "pandit",
+      "is_active": true,
+      "password_set_at": "2026-06-06T10:13:52.970885Z",
+      "created_at": "2026-06-06T10:13:52.970885Z",
+      "updated_at": "2026-06-06T10:13:52.970885Z"
+    },
+    {
+      "id": "3dd9a05d-0154-4f20-b051-da6f1483e3e4",
+      "username": "premlata",
+      "email": "premlata@example.com",
+      "first_name": "Admin",
+      "last_name": "lata",
+      "is_active": true,
+      "password_set_at": "2026-06-06T10:13:29.458971Z",
+      "created_at": "2026-06-06T10:13:29.458971Z",
+      "updated_at": "2026-06-06T10:13:29.458971Z"
+    },
+    {
+      "id": "05ada1bb-78b9-4307-b616-2bc832d4902a",
+      "username": "admin",
+      "email": "admin@example.com",
+      "first_name": "Admin",
+      "last_name": "User",
+      "is_active": true,
+      "password_set_at": "2026-06-06T10:12:30.320253Z",
+      "created_at": "2026-06-06T10:12:30.320253Z",
+      "updated_at": "2026-06-06T10:12:30.320253Z"
+    },
+    {
+      "id": "706b7d80-5d04-4ebd-8bbf-bb05add2ea3c",
+      "username": "sushant",
+      "email": "sushant@example.com",
+      "first_name": "Sushant",
+      "last_name": "Kumar",
+      "is_active": true,
+      "last_login_at": "2026-06-07T12:03:57.771397Z",
+      "last_activity_at": "2026-06-07T12:03:57.771397Z",
+      "password_set_at": "2026-06-06T09:02:12.362972Z",
+      "created_at": "2026-06-06T09:02:12.362972Z",
+      "updated_at": "2026-06-06T09:02:12.362972Z"
+    }
+  ],
+  "page": 1,
+  "page_size": 20,
+  "total_count": 5,
+  "total_pages": 1
+}
+\n-- Get user e6f801d0-c188-4ecf-a546-3472f01ce50a --
+{
+  "success": true,
+  "data": {
+    "id": "e6f801d0-c188-4ecf-a546-3472f01ce50a",
+    "username": "testuser_1780833837",
+    "email": "testuser_1780833837@example.com",
+    "first_name": "Test",
+    "last_name": "User",
+    "is_active": true,
+    "password_set_at": "2026-06-07T12:03:57.982695Z",
+    "created_at": "2026-06-07T12:03:57.982695Z",
+    "updated_at": "2026-06-07T12:03:57.982695Z"
+  }
+}
+\n-- Update user e6f801d0-c188-4ecf-a546-3472f01ce50a --
+{
+  "success": true,
+  "data": {
+    "id": "e6f801d0-c188-4ecf-a546-3472f01ce50a",
+    "username": "testuser_1780833837",
+    "email": "testuser_1780833837@example.com",
+    "first_name": "Updated",
+    "last_name": "User",
+    "is_active": true,
+    "password_set_at": "2026-06-07T12:03:57.982695Z",
+    "created_at": "2026-06-07T12:03:57.982695Z",
+    "updated_at": "2026-06-07T12:03:57.982695Z"
+  }
+}
+\n-- Roles: create, list, assign --
+{
+  "success": true,
+  "data": {
+    "id": "1c547712-1311-4783-be97-a5aee400bd9b",
+    "name": "testrole_1780833837",
+    "description": "test role",
+    "created_at": "2026-06-07T12:03:58.036075632Z",
+    "updated_at": "2026-06-07T12:03:58.036075632Z"
+  }
+}
+{
+  "data": [
+    {
+      "id": "821f5e19-0b78-42cf-b63f-1190f554b542",
+      "name": "admin",
+      "description": "Administrator role with full permissions",
+      "created_at": "2026-06-06T09:02:12.304085Z",
+      "updated_at": "2026-06-06T09:02:12.304085Z"
+    },
+    {
+      "id": "1c547712-1311-4783-be97-a5aee400bd9b",
+      "name": "testrole_1780833837",
+      "description": "test role",
+      "created_at": "2026-06-07T12:03:58.036075Z",
+      "updated_at": "2026-06-07T12:03:58.036075Z"
+    }
+  ],
+  "page": 1,
+  "page_size": 20,
+  "total_count": 2,
+  "total_pages": 1
+}
+\n-- Assign role to user --
+{
+  "success": true,
+  "data": {
+    "message": "role assigned"
+  }
+}
+\n-- Get user roles --
+{
+  "success": true,
+  "data": [
+    {
+      "id": "1c547712-1311-4783-be97-a5aee400bd9b",
+      "name": "testrole_1780833837",
+      "description": "test role",
+      "created_at": "2026-06-07T12:03:58.036075Z",
+      "updated_at": "2026-06-07T12:03:58.036075Z"
+    }
+  ]
+}
+\n-- Remove role --
+{
+  "success": true,
+  "data": {
+    "message": "role removed"
+  }
+}
+\n-- Security policies: create & attach --
+{
+  "success": true,
+  "data": {
+    "id": "086d03e1-149c-489f-9020-05ceb0b372d0",
+    "name": "test-policy",
+    "description": "test policy",
+    "account_expiry_days": 0,
+    "password_expiry_days": 0,
+    "idle_timeout_minutes": 0,
+    "inactivity_lock_days": 0,
+    "max_login_attempts": 0,
+    "lockout_duration_minutes": 0,
+    "created_at": "2026-06-07T12:03:58.083947882Z",
+    "updated_at": "2026-06-07T12:03:58.083947882Z"
+  }
+}
+\n-- Link policy to user --
+{
+  "success": true,
+  "data": {
+    "message": "policy linked"
+  }
+}
+\n-- Get user policies --
+{
+  "success": true,
+  "data": [
+    {
+      "id": "086d03e1-149c-489f-9020-05ceb0b372d0",
+      "name": "test-policy",
+      "description": "test policy",
+      "account_expiry_days": 0,
+      "password_expiry_days": 0,
+      "idle_timeout_minutes": 0,
+      "inactivity_lock_days": 0,
+      "max_login_attempts": 0,
+      "lockout_duration_minutes": 0,
+      "created_at": "2026-06-07T12:03:58.083947Z",
+      "updated_at": "2026-06-07T12:03:58.083947Z"
+    }
+  ]
+}
+\n-- Unlink policy --
+{
+  "success": true,
+  "data": {
+    "message": "policy unlinked"
+  }
+}
+\n-- Cleanup: delete created role, policy, user --
+\n== Done: Sun Jun  7 17:33:58 IST 2026 ==
+Log file saved to user-management-api-test.log
